@@ -1,0 +1,37 @@
+[
+    {
+        "image": "https://example.com/images/book1.jpg",
+        "title": "The Silent Code",
+        "price": 499,
+        "description": "A thrilling story about a young developer who uncovers a hidden algorithm that could change the world.",
+        "author": "Daniel Harper"
+    },
+    {
+        "image": "https://example.com/images/book2.jpg",
+        "title": "Mastering React",
+        "price": 699,
+        "description": "A complete guide to building modern web applications using React and best frontend practices.",
+        "author": "Sophia Mitchell"
+    },
+    {
+        "image": "https://example.com/images/book3.jpg",
+        "title": "The Lost Kingdom",
+        "price": 399,
+        "description": "An epic fantasy adventure following a warrior on a quest to reclaim a forgotten empire.",
+        "author": "Ethan Reynolds"
+    },
+    {
+        "image": "https://example.com/images/book4.jpg",
+        "title": "Mindset of Champions",
+        "price": 299,
+        "description": "A motivational book exploring the habits and mental strategies of successful individuals.",
+        "author": "Olivia Carter"
+    },
+    {
+        "image": "https://example.com/images/book5.jpg",
+        "title": "The Art of Productivity",
+        "price": 450,
+        "description": "Practical techniques and proven systems to maximize productivity and achieve your goals efficiently.",
+        "author": "Liam Anderson"
+    }
+]
